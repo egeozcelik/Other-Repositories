@@ -20,6 +20,9 @@ namespace PGP
                     var plainBytes = Encoding.UTF8.GetBytes(plainText);
                     cryptoStream.Write(plainBytes, 0, plainBytes.Length);
                     cryptoStream.FlushFinalBlock();
+
+
+
                     return memoryStream.ToArray();
                 }
             }
